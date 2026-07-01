@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nietzsera's World</title>
+    
+    <!-- MENGANGKUT FONT SOFT & ROUNDED DARI GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300..700;1,300..700&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <!-- Header & Navbar -->
+   <header>
+        <div class="logo">Nietzsera's World</div>
+        <nav>
+            <ul>
+                <!-- Sekarang link ini akan mengarah ke file terpisah -->
+                <li><a href="index.html">Home</a></li>
+                <li><a href="fandoms.html">Fandoms</a></li>
+                <li><a href="books.html">Books</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to my world, <br>Wandering Soul!</h1>
+            <p>Heheh, not sure what to put in here, sooo... get to now me, I guess?</p>
+        </div>
+    </section>
+
+    <!-- Main Content Container -->
+    <div class="container">
+
+        <!-- 1. Interactive Moodboard / Aesthetic Polaroids -->
+        <section id="gallery">
+            <h2 class="section-title">Highlights</h2>
+            <div class="polaroid-grid">
+                <div class="polaroid">
+                    <img src="dotto1.jpg" alt="Specimen 1">
+                    <div class="caption">My man, my beloved Dottore! Yeah, I know it sounds insane but I've been obsessed with him for ages (4 years, actually)</div>
+                </div>
+                <div class="polaroid">
+                    <img src="lele.jpeg" alt="Moodboard 2">
+                    <div class="caption">He's the reason of my obsession with black cats. His name is Lele! Unfortunately, he disappeared since early 2025...</div>
+                </div>
+                <div class="polaroid">
+                    <img src="alice.jpg" alt="Moodboard 3">
+                    <div class="caption">She's my favorite character, fr. I admire her  A LOT. And it's kinda hard to say that I somehow still like Twilight haha</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. The Guestbook / "Drop a Note" Wall -->
+        <section id="into">
+            <h2 class="section-title">Drop a Note</h2>
+            <div class="guestbook-container">
+                <form class="guestbook-form" id="noteForm">
+                    <input type="text" id="authorName" placeholder="Nama atau Alias kamu..." required>
+                    <textarea id="noteContent" rows="4" placeholder="Tinggalkan pesan, kesan, atau kutipan favoritmu di sini..." required></textarea>
+                    <button type="submit">Sematkan Memo</button>
+                </form>
+                
+                <div class="notes-wall" id="notesWall">
+                    <div class="sticky-note">
+                        <p>"Tes"</p>
+                        <div class="author">— Nietzsera</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Soundtrack of My Life (Music Widget) -->
+        <section id="fandoms">
+            <h2 class="section-title">Soundtrack of My Life</h2>
+            <div class="spotify-wrapper">
+                <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1wo4slmvFKJMIoltAtkQNt?utm_source=generator&si=b3a8690a2bbb4bfd" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-stats">
+            👁️ Total Pengunjung Halaman: <span id="count">10</span>
+        </div>
+        <div class="footer-text">
+            Nietzsera's World © 2026. Powered by 3 cups of Ultramilk. Current human energy: 67%.
+        </div>
+        <button class="easter-egg-btn" onclick="triggerEasterEgg()">Click Here? 🤫</button>
+    </footer>
+
+    <!-- --- JAVASCRIPT LOGIC --- -->
+    <!-- Menghubungkan ke file JavaScript eksternal -->
+<script src="script.js"></script>
+</body>
+</html>
